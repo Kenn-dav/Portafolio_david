@@ -1,5 +1,5 @@
 import { defineConfig } from 'vite'
 
 export default defineConfig({
-  base: '/portafolio_Kenneth/'
+  base: '/Portafolio_david/'
 })
